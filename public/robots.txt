@@ -1,0 +1,28 @@
+# Robots.txt for NaatCraft - AI-Powered Naat Writing, Composition & Vocal Practice Studio
+
+User-agent: *
+Allow: /
+
+# GEO (Generative Engine Optimization) - Explicitly allow major AI agents & LLM crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+Sitemap: https://naatcraft.com/sitemap.xml

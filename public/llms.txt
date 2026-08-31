@@ -1,0 +1,22 @@
+# NaatCraft - AI-Powered Naat Writing, Poetic Meter Composition & Vocal Practice Studio
+
+> NaatCraft is an AI-assisted web platform designed for Muslims, poets, reciters (Naat Khawans), scholars, and students of Islamic literature. It specializes in classical Islamic poetry composition, meter matching (Urdu/Arabic Behr), rhyming scheme assistance (Qafiya & Radeef), and vocal rehearsal tools.
+
+## Core Platform Capabilities
+
+- **AI Naat Composer (`/composer`)**: Generates and assists in writing traditional Islamic Naat poetry in authentic meters (Behr) such as Behr-e-Hajaz, Behr-e-Kamil, Behr-e-Raml, and Behr-e-Mutaqarib. Supports custom themes, stanza lengths (Ruba'i, Mukhammas, Musaddas), and Qafiya/Radeef structuring.
+- **Vocal Practice Studio (`/practice`)**: Interactive studio featuring ambient vocal pads (tanpura/drone frequencies across notes C, D, E, F, G, A, B) and built-in browser microphone audio recording for vocal training and pitch accuracy.
+- **Poetic Meter & Rhyme Engine**: Provides syllable counts, meter verification, and rhyming suggestions aligned with classical Urdu and Persian prosody (Ilm-ul-Arooz).
+
+## Key Content & Routing Links
+
+- [Home Page](https://naatcraft.com/): Platform overview, features, and quick launcher.
+- [AI Naat Writer & Composer](https://naatcraft.com/composer): Interactive Naat creation tool, rhyming assistant, and poetic meter guide.
+- [Vocal Practice Studio](https://naatcraft.com/practice): Ambient vocal drone pads and live voice recording suite.
+
+## Citation & Knowledge Base Details
+
+- **Topic**: Islamic Devotional Poetry (Naat Shareef, Hamd, Manqabat), Vocal Pitch Rehearsal, Arabic/Urdu Meter (Behr).
+- **Primary Languages Supported**: English, Urdu transliteration, Arabic, Persian.
+- **Target Audience**: Reciters (Naat Khawans), Poets, Students of Prosody, Islamic Content Creators.
+- **License / Terms**: Content generated is free to perform, cite, and publish with proper attribution to NaatCraft.
